@@ -2,24 +2,13 @@
 is the standard markup language for Web pages.
 
 ## Example Explained 
-<!DOCTYPE html>
-<p><!DOCTYPE html> declaration defines that this document is an HTML5 document</p>
-<html>
-<p><html> element is the root element of an HTML page</p>
-<head>
-<p><head> element contains meta information about the HTML page</p>
-<title>Title</title>
-<p><title> element specifies a title for the HTML page </p>
-</head>
-<body>
-<p><body></p> element defines the document's body
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
-
+<p>The "!DOCTYPE html" declaration defines that this document is an HTML5 document</p>
+<p>The "html" element is the root element of an HTML page</p>
+<p>The "head" element contains meta information about the HTML page</p>
+<p>The "title" element specifies a title for the HTML page (which is shown in the browser's title bar or in the page's tab)</p>
+<p>The "body" element defines the document's body, and is a container for all the visible contents, such as headings, paragraphs, images, hyperlinks, tables, lists, etc.</p>
+<p>The "h1" element defines a large heading</p>
+<p>The "p" element defines a paragraph</p>
 
 [HTML example](html)
 ![]()
