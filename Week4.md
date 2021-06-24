@@ -10,5 +10,4 @@
 <details> - Defines additional details that the user can open and close on demand<br>
 <summary> - Defines a heading for the <details> element<br></p>
 
-8 prime
-10 vector
+<a href="https://github.com/Selesfia/wp109b/blob/main/Personal_Web.html">Visit My Personal Blog HW</a>
