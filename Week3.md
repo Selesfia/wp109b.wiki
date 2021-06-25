@@ -59,9 +59,12 @@ p {
   color: red;
 }
 ```
+```
+The CSS color property defines the text color to be used.
+The CSS font-family property defines the font to be used.
+The CSS font-size property defines the text size to be used.
+CSS padding property defines a padding (space) between the text and the border.
+The CSS margin property defines a margin (space) outside the border.
+```
 
-<p>The CSS color property defines the text color to be used.<br>
-The CSS font-family property defines the font to be used.<br>
-The CSS font-size property defines the text size to be used.<br>
-CSS padding property defines a padding (space) between the text and the border.<br>
-The CSS margin property defines a margin (space) outside the border.<br></p>
+Source : w3schools
