@@ -1,4 +1,6 @@
 <a href="https://www.facebook.com/ccckmit/videos/10158950224166893/">Week11 Live</a>
+<p><a href="https://www.w3schools.com/html/html5_draganddrop.asp">Drag & Drop</a></p>
+<p><a href="https://www.w3schools.com/html/html5_webstorage.asp">Web Storage</a></p>
 
 ```
 <!DOCTYPE html>
