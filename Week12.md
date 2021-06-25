@@ -1,5 +1,11 @@
 # Fork
 <a href="https://www.facebook.com/ccckmit/videos/10158962564926893/">Week12 Live</a>
+<a href="https://www.w3schools.com/js/js_htmldom_methods.asp">HTML DOM method</a>
+<a href="https://www.w3schools.com/js/js_htmldom_document.asp">HTML DOM document</a>
+<a href="https://www.w3schools.com/js/js_htmldom_elements.asp">HTML DOM element</a>
+<a href="https://www.w3schools.com/js/js_htmldom_html.asp">HTML DOM</a>
+
+
 
 
 ```
@@ -80,4 +86,4 @@ mac020:02-child mac020$ 54084: I am parent!
 54086: I am child!
 ```
 
-Source : github, facebook
+Source : github, facebook, w3schools
