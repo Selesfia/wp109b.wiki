@@ -1,7 +1,7 @@
 <p><a href="https://www.facebook.com/ccckmit/videos/10159049589331893/">Week17 Live</a></p>
 <p><a href="https://www.w3schools.com/howto/howto_css_fading_buttons.asp">How to Fading Button</a></p>
 <p><a href="https://www.w3schools.com/howto/howto_css_full_page.asp">Full Page Image</a></p>
-<p><a href="file:///C:/Users/ASUS/Documents/Learning%20Course%20and%20Material/Visual%20Studio%20Code/JesslineVS/wp109b/Personal_Web.html">Personal Blog Fading Button</a></p>
+<p><a href="https://github.com/Selesfia/wp109b/blob/main/Personal_Web.html">Personal Blog Fading Button</a></p>
 
 ```
 Fading Button
