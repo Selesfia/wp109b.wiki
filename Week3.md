@@ -9,10 +9,12 @@
 <p>External - by using a <link> element to link to an external CSS file</p>
 
 Inline CSS
-"<h1 style="color:blue;">A Blue Heading</h1>"
-"<p style="color:red;">A red paragraph.</p>"
-
+```
+<h1 style="color:blue;">A Blue Heading</h>
+<p style="color:red;">A red paragraph.</p>
+```
 Internal CSS
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -29,8 +31,10 @@ p    {color: red;}
 
 </body>
 </html>
+```
 
 External CSS
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -54,6 +58,7 @@ h1 {
 p {
   color: red;
 }
+```
 
 <p>The CSS color property defines the text color to be used.<br>
 The CSS font-family property defines the font to be used.<br>
