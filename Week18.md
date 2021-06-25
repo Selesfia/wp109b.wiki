@@ -1,7 +1,7 @@
-<a href="https://www.facebook.com/ccckmit/videos/10159065242906893/">Week18 Live</a>
-<a href="https://github.com/Selesfia/wp109b/blob/main/css/style.css">CSS Code</a>
-<a href="https://github.com/Selesfia/wp109b/blob/main/Personal_Web.html">Text on Image</a>
-<a href="https://www.w3schools.com/howto/howto_css_image_text.asp">How to Put Text on Image</a>
+<p><a href="https://www.facebook.com/ccckmit/videos/10159065242906893/">Week18 Live</a></p>
+<p><a href="https://github.com/Selesfia/wp109b/blob/main/css/style.css">CSS Code</a></p>
+<p><a href="https://github.com/Selesfia/wp109b/blob/main/Personal_Web.html">Text on Image</a></p>
+<p><a href="https://www.w3schools.com/howto/howto_css_image_text.asp">How to Put Text on Image</a></p>
 
 ```
 Full Image
