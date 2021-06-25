@@ -26,6 +26,7 @@ header{
      <header>
          <div class="main">
             <div class="container">
+              <img src="wallpaper.jpg" background-size: cover; >
                 <div class="centered">Hii!! In this page I'll just do some simple introduction about myself and what the content of this website is.
                     My Name is Jessline, currently I'm in Taiwan to take my bachelor degree. About the content, I'll just post about random thing no specific theme or whatsoever. It can be place, music, anime, novel or maybe manga/manhua/manhwa.</div>
               </div>
