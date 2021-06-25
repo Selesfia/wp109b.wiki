@@ -16,3 +16,5 @@
 <p>Use the <img> element (inside <a>) to use an image as a link</p>
 <p>Use the mailto: scheme inside the href attribute to create a link that opens the user's email program</p>
 ```
+
+Source : w3schools
