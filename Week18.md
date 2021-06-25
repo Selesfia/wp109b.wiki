@@ -6,7 +6,7 @@
 ```
 Full Image
 header{
-    background-image: url(Wallpaper.jpg);
+    background-image: url(wallpaper.jpg);
     height: 100vh;
     background-size: cover;
     background-position: center;
