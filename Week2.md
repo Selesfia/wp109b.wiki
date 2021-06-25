@@ -1,12 +1,16 @@
 # HTML Links
 
 <p>The HTML <a> tag defines a hyperlink. It has the following syntax：</p>
-"<p><a href="url">link text</a></p>"
+```
+<p><a href="url">link text</a></p>
+```
 <p>The most important attribute of the <a> element is the href attribute, which indicates the link's destination.</p>
 
-"<a href="default.asp">
+```
+<a href="default.asp">
 <img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
-</a>"
+</a>
+```
 
 <p>Use the <a> element to define a link</p>
 <p>Use the href attribute to define the link address</p>
