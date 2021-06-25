@@ -1,4 +1,4 @@
-<p><a href="httphttps://www.facebook.com/ccckmit/videos/10158997110611893/">Week14 Live</a></p>
+<p><a href="https://www.facebook.com/ccckmit/videos/10158997110611893/">Week14 Live</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/tree/master/11-app/markdown">mark down</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/tree/master/11-app/blog">blog</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/blob/master/08-canvas/03-event/mouseMove.html">Mouse Event</a></p>
