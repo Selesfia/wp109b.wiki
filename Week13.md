@@ -1,4 +1,3 @@
-<p><a href="https://www.facebook.com/ccckmit/videos/10158979249146893/">Week13 Live</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/blob/master/06-module/01-hello/hello.html">Module (hello)</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/blob/master/06-module/02-time/index.html">Module (time)</a></p>
 <p><a href="https://gitlab.com/ccc109/wp/-/blob/master/05-bom/02-hash/book.html">BOM</a></p>
